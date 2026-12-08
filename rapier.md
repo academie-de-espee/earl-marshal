@@ -62,6 +62,7 @@ For youth rapier fighters, additional rules apply as defined in [Section 3.9 of 
 ## Information
 * [Extreme Heat Guidance for Marshals](/documents/heat-guidance/for-marshals.pdf)
 * [Extreme Heat Guidance for Participants](/documents/heat-guidance/for-participants.pdf)
+* [Rapier Marshal Meeting Notes - Unevent 2026](/rapier/unevent-2026/)
 * [Rapier Marshal Meeting Notes - Unevent 2025](/rapier/unevent-2025/)
 * [Rapier Marshal Meeting Notes - Unevent 2024](/rapier/unevent-2024/)
 * [Rapier Marshal Meeting Notes - Unevent 2023](/rapier/unevent-2023/)
